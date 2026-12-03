@@ -1,6 +1,6 @@
 # Frontend Mentor - FAQ accordion solution
 
-![Design preview for the FAQ accordion coding challenge](faq-accordion.png)
+![Design preview for the FAQ accordion coding challenge](./design/faq-accordion.png)
 
 
 ### The challenge
