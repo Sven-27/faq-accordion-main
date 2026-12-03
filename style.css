@@ -14,14 +14,14 @@
 }
 
 body {
-    background-color: var(--purple-100);
-    color: var(--black);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    font-family: 'Work Sans', sans-serif;
-    background: url('./assets/images/background-pattern-mobile.svg') no-repeat top center fixed;
+  color: var(--purple-950);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Work Sans', sans-serif;
+  background: url('./assets/images/background-pattern-mobile.svg') no-repeat top center fixed;
+  background-color: var(--purple-100) !important;
   
     @media screen and (width > 600px){
       background: url('./assets/images/background-pattern-desktop.svg') no-repeat top center fixed;
@@ -30,7 +30,7 @@ body {
     .accordion{
       display: flex;
       flex-direction: column;
-      width: clamp(327px, 80vw, 600px);
+      width: min(600px, 100% - 3rem);
       padding: clamp(24px, 6vw, 40px);
       border-radius: clamp(8px, 3vw, 16px);
       background: var(--white);
@@ -54,8 +54,16 @@ body {
 
       details {
 
+        &:hover{
+          cursor: pointer;
+        }
+
         summary{
           line-height: 1.2;
+
+           &:hover, &:focus-visible { 
+            color: var(--voilet-600); 
+          }
           
           @media screen and (width > 450px) {
             line-height: 1.3;
